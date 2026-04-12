@@ -3,8 +3,6 @@
   background-color: #ffe4bb;
 }
 .drinkmenu {
-  /*メニュー全体の設定*/
-  /*  ↓解答を入力  */
   display: flex;
   justify-content: center;
   gap: 20px;
@@ -12,7 +10,6 @@
   margin-bottom: 20px;
 }
 .drinkmenu-item {
-  /*メニューの各要素の設定*/
   background: white;
   padding: 20px;
   border-radius: 10px;
@@ -20,8 +17,6 @@
   transition: transform 0.2s;
 }
 .drinkmenu-item:hover {
-  /*カーソルを合わせたときの設定*/
-  /*  ↓解答を入力  */
   transform: scale(1.1);
   cursor: pointer;
 }
@@ -29,18 +24,18 @@
 /*問題1*/
 /*背景に色を付けよう*/
 
-/* (1)全体の背景 */
+/* (1)全体の背景色を変更する */
 /* background-colorで背景の色を指定する。
    カラーコード: #fff8e1 (他の色でもOK)
 */
-/* (2)全体の文字の配置 */
+/* (2)全体の文字の配置を中央揃えにする */
 /* text-alignで文字を中央揃えにする。
 */
-/* (3)ヘッダーの背景 */
+/* (3)ヘッダーの背景色を変更する */
 /* background-colorで背景の色を指定する。
    カラーコード: #ffcc80
 */
-/* (4)ヘッダーの背景 */
+/* (4)見出しの背景色を変更する */
 /* background-colorで背景の色を指定する。
    カラーコード: #ffe4bb
 */
@@ -61,14 +56,15 @@ body {
   padding: 10px;
   background-color: #ffe4bb;
 }
+
 /*問題2*/
 /*メニューの配置を整えよう*/
 
 /* (1)横一列に並べる */
-/*  displayでレイアウトを指定する。
-    flex: 水平方向に要素を配置
+/* displayでレイアウトを指定する。
+   flex: 水平方向に要素を配置
 */
-/* (2)要素の中央揃え */
+/* (2)要素を中央揃えにする */
 /* justify-contentで水平方向のレイアウトを指定する。
   flex-start: 左揃え
   flex-end: 右揃え
@@ -76,10 +72,11 @@ body {
 */
 /* (3)間隔をあける */
 /* gapで要素間の余白をつくる。
-    (単位はpxを使う)
+   余白の大きさは20px。
 */
 /* (4)上に余白をつくる */
 /* marginで要素の外側の余白を指定する。
+   余白の大きさは20px。
 */
 .foodmenu {
   /*メニュー全体の設定*/
@@ -98,11 +95,12 @@ body {
   transition: transform 0.2s;
 }
 /*問題3*/
-/*hoverを使ってメニューにアニメーションをつけよう。*/
+/*hoverを使ってメニューにアニメーションをつけよう*/
 
 /* (1)メニューを拡大する */
 /* transformで形・大きさを変える。
    scaleで要素の拡大・縮小度を指定する。
+   大きさは1.1倍になるようにする。
 */
 /* (2)カーソルを変える */
 /* cursorで矢印から他の表示に変える。
